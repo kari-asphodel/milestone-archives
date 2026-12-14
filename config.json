@@ -1,1 +1,27 @@
-{"term":"2701","course":"COS119","timezone":"America/New_York","instructor":"kari-asphodel","weeklyCommits":4,"weeklyIssues":3,"minimumClasses":3,"weeks":[{"start":null,"end":null},{"start":null,"end":null},{"start":null,"end":null},{"start":null,"end":null}]}
+{
+  "term": "2701",
+  "course": "COS119",
+  "timezone": "America/New_York",
+  "instructor": "kari-asphodel",
+  "weeklyCommits": 4,
+  "weeklyIssues": 3,
+  "minimumClasses": 3,
+  "weeks": [
+    {
+      "start": "2027-01-04T00:00:00-05:00",
+      "end": "2027-01-11T00:00:00-05:00"
+    },
+    {
+      "start": "2027-01-11T00:00:00-05:00",
+      "end": "2027-01-18T00:00:00-05:00"
+    },
+    {
+      "start": "2027-01-18T00:00:00-05:00",
+      "end": "2027-01-25T00:00:00-05:00"
+    },
+    {
+      "start": "2027-01-25T00:00:00-05:00",
+      "end": "2027-01-30T00:00:00-05:00"
+    }
+  ]
+}
